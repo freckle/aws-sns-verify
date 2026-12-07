@@ -1,5 +1,7 @@
 ## [_Unreleased_](https://github.com/freckle/aws-sns-verify/compare/v0.1.0.0...main)
 
+- Replace `pem` with `crypton-pem`
+
 ## [v0.1.0.0](https://github.com/freckle/aws-sns-verify/compare/v0.0.0.3...v0.1.0.0)
 
 - Replace `memory` with `ram` for `crypton-1.1`
