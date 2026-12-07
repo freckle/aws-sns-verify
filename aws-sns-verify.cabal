@@ -73,12 +73,12 @@ library
       aeson
     , base >=4.7 && <5
     , bytestring
+    , crypton-pem
     , crypton-x509 >=1.9.0
     , crypton-x509-validation >=1.9.0
     , errors
     , http-conduit
     , network-uri
-    , pem
     , ram
     , regex-tdfa
     , text
